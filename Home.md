@@ -89,12 +89,12 @@ _finishing a usable build_
 * set up event planning
 
 #### Week 3
-* [goals for the week]
+_goals for the week_
 * set up login
 * create search feature
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+_goals for the week, should be finishing all core features_
 * make it look nice
 
 #### Week 5
