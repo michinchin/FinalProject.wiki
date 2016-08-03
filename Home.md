@@ -13,8 +13,7 @@ Welcome to the Group-Social-App wiki!
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
+ 
 
 ---
 
@@ -96,13 +95,5 @@ _goals for the week_
 #### Week 4
 _goals for the week, should be finishing all core features_
 * make it look nice
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
