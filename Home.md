@@ -31,6 +31,7 @@ Anyone within a social group hoping to talk and interact with other members of t
 * send, receive, and react to group messages
 * post photos and videos, view and save photos with permission by user who posted, react to photos and videos, flag photos
 * create events and hangouts, with descriptions and pictures entailing event-- others users can respond and reply with yes, no, or maybe
+* search for events, users, and groups
 * join and create groups with picture and description
 * easily switch between groups
 
@@ -47,6 +48,7 @@ Anyone within a social group hoping to talk and interact with other members of t
   * events screen
   * create new events screen
   * user screen
+
 #### External services
 * [list which APIs or external services will your app use?]
 
@@ -63,6 +65,7 @@ Anyone within a social group hoping to talk and interact with other members of t
   * Post
   * FlaggedContent
   * Like
+
 #### Data models
 * [list all Parse data models your app will need]
 
@@ -75,17 +78,24 @@ Anyone within a social group hoping to talk and interact with other members of t
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* set up parse and heroku
+* set up views
+* finish makestagram tutorial
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* set up chat
+* set up video/photo sharing
+* set up event planning
 
 #### Week 3
 * [goals for the week]
+* set up login
+* create search feature
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+* make it look nice
 
 #### Week 5
 _starting the polish_
